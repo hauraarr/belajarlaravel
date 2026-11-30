@@ -7,6 +7,13 @@
 </head>
 <body>
 
+<nav>
+        <a href="/home">Beranda</a> |
+        <a href="/about">About</a> |
+        <a href="/profile">Profile</a>
+    </nav>
+
+
     <h1>Profil Mahasiswa</h1>
 
     <p>Nama: {{$nama}} </p>
